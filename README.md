@@ -45,7 +45,7 @@ and update Status from `🔨 In Progress` / `📌 Planned` to `✅ Live`.
 #### Focused Tool & Domain Projects
 | Project | Domain | Primary Tools | Highlights | Status |
 |---|---|---|---|---|
-| **FMCG Inventory & Demand Planning Workbook** | FMCG / Supply Chain | Excel Advanced (Power Query, ETS) | Real retail food SKU demand (M5 Walmart): ABC Pareto classification, `FORECAST.ETS`, safety stock, and service-level simulation | 🔨 In Progress |
+| **[FMCG Inventory & Demand Planning Workbook](https://github.com/Sadittsu/fmcg-inventory-demand-planning)** | FMCG / Supply Chain | Excel Advanced (Power Query, ETS) | Real retail food SKU demand (M5 Walmart): ABC-XYZ classification, `FORECAST.ETS`, safety stock, and service-level simulation | ✅ Live |
 | **Retail Bank Customer & Transaction Analysis** | Banking | SQL (PostgreSQL) | Relational analysis across 8 banking tables (~1M transactions): running balances, customer cohorts, and pre-default signals | 📌 Planned |
 | **Motor Insurance Claim Frequency EDA** | General Insurance | Python (`pandas`, `seaborn`) | Exposure-weighted claim frequency profiling across ~678K motor policies by driver and vehicle risk factors | 📌 Planned |
 | **Indonesia Insurance Market After PAYDI Regulation** | Life & General Insurance | Tableau Public · Power Query | Industry-level premium & claims trajectory across Indonesian life vs. general insurance lines (OJK statistics) | 📌 Planned |
